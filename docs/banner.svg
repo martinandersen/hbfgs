@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="H-BFGS: quasi-Newton optimization with hierarchical low-rank Hessian approximations">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#132440"/>
+      <stop offset="1" stop-color="#0f1b2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="260" rx="20" fill="url(#bg)"/>
+  <g>
+    <rect x="41.5" y="31.5" width="22.0" height="22.0" rx="2.5" fill="#f5b942"/>
+    <rect x="66.5" y="31.5" width="22.0" height="22.0" rx="2.5" fill="#4f9ad8"/>
+    <rect x="69.1" y="34.1" width="2.0" height="16.7" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="73.1" y="34.1" width="12.7" height="2.0" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="41.5" y="56.5" width="22.0" height="22.0" rx="2.5" fill="#4f9ad8"/>
+    <rect x="44.1" y="59.1" width="2.0" height="16.7" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="48.1" y="59.1" width="12.7" height="2.0" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="66.5" y="56.5" width="22.0" height="22.0" rx="2.5" fill="#f5b942"/>
+    <rect x="91.5" y="31.5" width="47.0" height="47.0" rx="2.5" fill="#3274b0"/>
+    <rect x="97.1" y="37.1" width="2.8" height="35.7" rx="1.4" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="102.8" y="37.1" width="30.1" height="2.8" rx="1.4" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="41.5" y="81.5" width="47.0" height="47.0" rx="2.5" fill="#3274b0"/>
+    <rect x="47.1" y="87.1" width="2.8" height="35.7" rx="1.4" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="52.8" y="87.1" width="30.1" height="2.8" rx="1.4" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="91.5" y="81.5" width="22.0" height="22.0" rx="2.5" fill="#f5b942"/>
+    <rect x="116.5" y="81.5" width="22.0" height="22.0" rx="2.5" fill="#4f9ad8"/>
+    <rect x="119.1" y="84.1" width="2.0" height="16.7" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="123.1" y="84.1" width="12.7" height="2.0" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="91.5" y="106.5" width="22.0" height="22.0" rx="2.5" fill="#4f9ad8"/>
+    <rect x="94.1" y="109.1" width="2.0" height="16.7" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="98.1" y="109.1" width="12.7" height="2.0" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="116.5" y="106.5" width="22.0" height="22.0" rx="2.5" fill="#f5b942"/>
+    <rect x="141.5" y="31.5" width="97.0" height="97.0" rx="2.5" fill="#24507a"/>
+    <rect x="153.1" y="43.1" width="5.8" height="73.7" rx="2.9" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="164.8" y="43.1" width="62.1" height="5.8" rx="2.9" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="41.5" y="131.5" width="97.0" height="97.0" rx="2.5" fill="#24507a"/>
+    <rect x="53.1" y="143.1" width="5.8" height="73.7" rx="2.9" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="64.8" y="143.1" width="62.1" height="5.8" rx="2.9" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="141.5" y="131.5" width="22.0" height="22.0" rx="2.5" fill="#f5b942"/>
+    <rect x="166.5" y="131.5" width="22.0" height="22.0" rx="2.5" fill="#4f9ad8"/>
+    <rect x="169.1" y="134.1" width="2.0" height="16.7" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="173.1" y="134.1" width="12.7" height="2.0" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="141.5" y="156.5" width="22.0" height="22.0" rx="2.5" fill="#4f9ad8"/>
+    <rect x="144.1" y="159.1" width="2.0" height="16.7" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="148.1" y="159.1" width="12.7" height="2.0" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="166.5" y="156.5" width="22.0" height="22.0" rx="2.5" fill="#f5b942"/>
+    <rect x="191.5" y="131.5" width="47.0" height="47.0" rx="2.5" fill="#3274b0"/>
+    <rect x="197.1" y="137.1" width="2.8" height="35.7" rx="1.4" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="202.8" y="137.1" width="30.1" height="2.8" rx="1.4" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="141.5" y="181.5" width="47.0" height="47.0" rx="2.5" fill="#3274b0"/>
+    <rect x="147.1" y="187.1" width="2.8" height="35.7" rx="1.4" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="152.8" y="187.1" width="30.1" height="2.8" rx="1.4" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="191.5" y="181.5" width="22.0" height="22.0" rx="2.5" fill="#f5b942"/>
+    <rect x="216.5" y="181.5" width="22.0" height="22.0" rx="2.5" fill="#4f9ad8"/>
+    <rect x="219.1" y="184.1" width="2.0" height="16.7" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="223.1" y="184.1" width="12.7" height="2.0" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="191.5" y="206.5" width="22.0" height="22.0" rx="2.5" fill="#4f9ad8"/>
+    <rect x="194.1" y="209.1" width="2.0" height="16.7" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="198.1" y="209.1" width="12.7" height="2.0" rx="1.0" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="216.5" y="206.5" width="22.0" height="22.0" rx="2.5" fill="#f5b942"/>
+  </g>
+  <text x="290" y="128" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="84" font-weight="700" fill="#ffffff" letter-spacing="1">H-<tspan fill="#f5b942">BFGS</tspan></text>
+  <text x="293" y="172" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" fill="#c9d6e6">Quasi-Newton optimization with hierarchical</text>
+  <text x="293" y="204" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" fill="#c9d6e6">off-diagonal low-rank Hessian approximations</text>
+</svg>
